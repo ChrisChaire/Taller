@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Pro-Mecánica | Tu auto en manos expertas</title>
+    <meta name="description" content="Servicio mecánico profesional. Diagnóstico gratuito y reparaciones garantizadas el mismo día.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #FFD700; /* Amarillo alerta/taller */
+            --dark: #1A1A1A;
+            --light: #F4F4F4;
+            --text-dark: #333;
+            --white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--text-dark); background: var(--white); }
+
+        /* --- 2. Velocidad: Clases de Utilidad --- */
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .btn { display: inline-block; padding: 18px 32px; font-weight: 800; text-decoration: none; border-radius: 5px; transition: 0.3s; text-transform: uppercase; border: none; cursor: pointer; }
+        .btn-primary { background: var(--primary); color: var(--dark); }
+        .btn-primary:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3); }
+
+        /* --- 1. Hero Section (Claridad en 5 seg) --- */
+        header { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=1920') no-repeat center center/cover; height: 100vh; display: flex; align-items: center; color: var(--white); }
+        .hero-content { max-width: 700px; }
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 20px; }
+        h1 span { color: var(--primary); }
+        .subtitle { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9; }
+
+        /* --- 3. Patrón F: Info clave arriba izq --- */
+        nav { padding: 20px 0; position: absolute; width: 100%; z-index: 10; }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 800; font-size: 1.5rem; color: var(--white); }
+
+        /* --- 5. Prueba Social --- */
+        .social-proof { padding: 40px 0; background: var(--dark); color: var(--white); text-align: center; }
+        .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .stat-item h3 { font-size: 2.5rem; color: var(--primary); }
+
+        /* --- 4. Menos es Más (Promociones) --- */
+        .promo-section { padding: 80px 0; background: var(--light); text-align: center; }
+        .grid-promos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { background: var(--white); padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+        /* --- 6. Confianza (Historia/Nosotros) --- */
+        .about { padding: 80px 0; display: flex; align-items: center; flex-wrap: wrap; gap: 40px; }
+        .about-text { flex: 1; min-width: 300px; }
+        .about-img { flex: 1; min-width: 300px; border-radius: 10px; }
+
+        /* --- 7. Mobile First (Agenda) --- */
+        .agenda { padding: 80px 0; background: var(--dark); color: var(--white); }
+        form { background: var(--white); padding: 30px; border-radius: 10px; color: var(--dark); display: grid; gap: 15px; }
+        input, select { padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-family: inherit; }
+
+        /* --- Mapa --- */
+        .map-container { height: 400px; width: 100%; filter: grayscale(1); }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .hero-content { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-inner">
+            <div class="logo">PRO-MECÁNICA 🛠️</div>
+            <a href="tel:+123456789" style="color:white; font-weight:700; text-decoration:none;">📞 LLAMAR AHORA</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Tu auto listo hoy mismo <span>sin sorpresas en la cuenta.</span></h1>
+                <p class="subtitle">Especialistas en frenos, suspensión y motor. Diagnóstico computarizado de cortesía en tu primera visita.</p>
+                <a href="#agenda" class="btn btn-primary">Agendar Inspección Gratis</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="social-proof">
+        <div class="container stats">
+            <div class="stat-item"><h3>+15</h3><p>Años de Experiencia</p></div>
+            <div class="stat-item"><h3>5.0k</h3><p>Servicios Realizados</p></div>
+            <div class="stat-item"><h3>100%</h3><p>Garantía en Piezas</p></div>
+        </div>
+    </section>
+
+    <section class="promo-section">
+        <div class="container">
+            <h2>Ofertas de Temporada</h2>
+            <div class="grid-promos">
+                <div class="card">
+                    <h3>Cambio de Aceite</h3>
+                    <p>Filtro + Aceite sintético + revisión de 20 puntos de seguridad.</p>
+                    <h4 style="font-size: 1.5rem; margin: 15px 0;">$850 MXN</h4>
+                    <a href="#agenda" class="btn btn-primary" style="padding: 10px 20px;">Lo quiero</a>
+                </div>
+                <div class="card" style="border: 2px solid var(--primary);">
+                    <span style="background: var(--primary); padding: 5px 10px; font-size: 0.8rem; font-weight: 800;">POPULAR</span>
+                    <h3>Afinación Mayor</h3>
+                    <p>Limpieza de inyectores, bujías y cambio de filtros. Ahorra combustible.</p>
+                    <h4 style="font-size: 1.5rem; margin: 15px 0;">$1,499 MXN</h4>
+                    <a href="#agenda" class="btn btn-primary" style="padding: 10px 20px;">Lo quiero</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container about">
+        <img src="https://images.unsplash.com/photo-1530046339160-ce3e5b0c7a2f?auto=format&fit=crop&q=80&w=800" alt="Mecánico trabajando" class="about-img">
+        <div class="about-text">
+            <h2>Pasión por la precisión desde 2008</h2>
+            <p>En Pro-Mecánica no solo reparamos vehículos; garantizamos la tranquilidad de tu familia. Somos un negocio familiar que cree en la honestidad radical: si tu auto no lo necesita, no te lo cobraremos.</p>
+            <br>
+            <p>✅ Certificación Multimarca | ✅ Instalaciones Limpias | ✅ Reporte Digital</p>
+        </div>
+    </section>
+
+    <section id="agenda" class="agenda">
+        <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center;">
+            <div>
+                <h2>Agenda tu Inspección <span>100% Gratuita</span></h2>
+                <p>Trae tu auto, le conectamos el escáner y te damos un presupuesto real. Sin compromiso de reparación.</p>
+                <br>
+                <p>📍 Calle Mecánica 123, Colonia Industrial.</p>
+                <p>📱 WhatsApp: 55-1234-5678</p>
+            </div>
+            <form action="#">
+                <input type="text" placeholder="Tu nombre completo" required>
+                <input type="tel" placeholder="Tu número de WhatsApp" required>
+                <select>
+                    <option value="">¿Qué falla presenta?</option>
+                    <option value="mantenimiento">Mantenimiento preventivo</option>
+                    <option value="frenos">Frenos o Suspensión</option>
+                    <option value="motor">Luces en tablero / Motor</option>
+                    <option value="otro">Otro detalle</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Quiero mi diagnóstico gratis</button>
+            </form>
+        </div>
+    </section>
+
+    <section>
+        <iframe class="map-container" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.661144123!2d-99.1674!3d19.4326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI1JzU3LjQiTiA5OcKwMTAnMDIuNiJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <footer style="padding: 20px; text-align: center; background: #111; color: #666; font-size: 0.9rem;">
+        &copy; 2024 Pro-Mecánica Taller. Todos los derechos reservados. | <a href="#" style="color: #666;">Aviso de Privacidad</a>
+    </footer>
+
+</body>
+</html>
